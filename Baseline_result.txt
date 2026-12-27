@@ -1,0 +1,26 @@
+AMAZON ML SUMMER SCHOOL 2026
+
+WEEK 1 - BASELINE RESULTS
+
+Programming Language: Python
+Python Version: 3.14.7
+Jupyter Notebook: 7.7.0
+
+Environment Setup:
+Python Installation: Completed
+Jupyter Installation: Completed
+Notebook Execution: Successful
+
+Python Practice:
+
+1. Even or Odd: Completed
+2. Positive, Negative or Zero: Completed
+3. For Loop: Completed
+4. Multiplication Table: Completed
+5. While Loop: Completed
+
+Learning Status:
+
+Basic Python programming practiced.
+Conditional statements understood.
+For and while loops practiced.
